@@ -358,9 +358,10 @@ body-content{
     font-size: 18px;
 }
 .bodyfield{
-    background-color: brown;
+    background-color: pink;
     padding: 20px  100px 20px 100px;
     border: 1px solid #ccc;
+    border-radius: 10px;
 }
 .submit{
     font-size: 20px;
@@ -521,7 +522,7 @@ body-content{
     width: 400px;
     height: 500px;
 }
-.faceform{
+#faceform{
     font-size: 25px;
     display: grid;
     place-items: center;
@@ -543,10 +544,10 @@ body-content{
     font-size: 20px;
 }
 .facefield{
-    background-image: url(fImages/background-self.webp);
-    background-size: cover;
+    background-color: pink;
     padding: 20px  100px 20px 100px;
     border: 1px solid #ccc;
+    border-radius: 10px;
 }
 .submit{
     font-size: 20px;
@@ -628,8 +629,10 @@ body-content{
     place-items: center;
 }
 .hairfield{
-    padding: 20px  100px 20px 20px;
+    background-color: pink;
+    padding: 20px  100px 20px 100px;
     border: 1px solid #ccc;
+    border-radius: 10px;
 }
 .hairform1 {
     font-size: 25px;
@@ -693,8 +696,10 @@ body-content{
     place-items: center;
 }
 .skinfield{
-    padding: 20px  100px 20px 20px;
+    background-color: pink;
+    padding: 20px  100px 20px 100px;
     border: 1px solid #ccc;
+    border-radius: 10px;
 }
 .skinform1 {
     font-size: 25px;

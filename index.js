@@ -65,6 +65,7 @@ if (bodyForm && responseBox) {
 }
 
 
+const faceForm = document.getElementById('faceform');
 function calculateFaceShape(faceLength,
   foreheadWidth,
   cheekboneWidth,
