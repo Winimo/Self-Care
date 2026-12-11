@@ -330,7 +330,7 @@ body-content{
 .bodyt td:first-child {
     border-right: 2px solid #333;
 }
-.bodyform{
+#bodyform{
     font-size: 25px;
     display: grid;
     place-items: center;
@@ -351,9 +351,14 @@ body-content{
     border: 1px solid;
     font-size: 20px;
 }
+.measurement-unit{
+    margin: 8px 0 0 0;
+    padding: 10px 18px;
+    border: 1px solid;
+    font-size: 18px;
+}
 .bodyfield{
-    background-image: url(fImages/background-self.webp);
-    background-size: cover;
+    background-color: brown;
     padding: 20px  100px 20px 100px;
     border: 1px solid #ccc;
 }
@@ -545,6 +550,16 @@ body-content{
 }
 .submit{
     font-size: 20px;
+    font-weight: 500;
+    cursor: pointer;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+}
+.submit:hover {
+  background: linear-gradient(135deg, #66b3ff, #3399ff);
+  box-shadow: 0 6px 14px rgba(0, 123, 255, 0.3);
+  transform: translateY(-2px);
 }
 .hairimg{
     width: 1350px;
@@ -698,4 +713,9 @@ body-content{
     font-size: 20px;
     padding: 10px 20px;
     margin-top: 50px;
+}
+#responseBox {
+    font-size: 30px;
+    margin-top: 20px;
+    color: #000;
 }

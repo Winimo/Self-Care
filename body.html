@@ -171,20 +171,27 @@
         <section>
             <h3 class="bodyform1">Enter your measurements to determine your body shape</h3>
             <iframe width="560" height="315" src="https://youtube.com/embed/1K-q3zhYtpw?si=gP2Rbc6kVkwZW594" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-        <form class="bodyform">
+        <form id="bodyform">
             <fieldset class="bodyfield">
+                <label for="measurement-unit" class="measure">Measurement unit</label><br>
+                <select id="measurement-unit" class="measurement-unit" required>
+                    <option value="cm" selected>Centimeters (cm)</option>
+                    <option value="in">Inches (in)</option>
+                </select><br><br>
                 <label for="shoulder" class="measure">Shoulder Measurement</label><br>
-                <input required type="number" id="shoulder" class="measures" placeholder="Shoulder"><br>
+                <input required type="number" min="0.1" step="0.1" id="shoulder" class="measures" placeholder="Shoulder"><br>
                 <label for="bust" class="measure">Bust (Chest) Measurement</label><br>
-                <input required type="number" id="bust" class="measures" placeholder="Bust"><br>
+                <input required type="number" min="0.1" step="0.1" id="bust" class="measures" placeholder="Bust"><br>
                 <label for="waist" class="measure">Waist Measurement</label><br>
-                <input required type="number" id="waist" class="measures" placeholder="Waist"><br>
+                <input required type="number" min="0.1" step="0.1" id="waist" class="measures" placeholder="Waist"><br>
                 <label for="hips" class="measure">Hips Measurement</label><br>
-                <input required type="number" id="hips" class="measures" placeholder="Hips"><br>
+                <input required type="number" min="0.1" step="0.1" id="hips" class="measures" placeholder="Hips"><br>
                 <button type="submit" class="submit">Submit</button>
+                <div><p id="responseBox"></p></div>
             </fieldset>
         </form>
         </section>
+        <script src="index.js"></script>
     </body>
     <footer class="footer"><p>&#169 2026 BeautiYou | Designed by WINIMO</p></footer>
 </html>

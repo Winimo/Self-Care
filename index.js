@@ -1,23 +1,20 @@
+const bodyForm = document.getElementById('bodyform');
+const responseBox = document.getElementById('responseBox');
+const btn = document.querySelector(".submit");
+
 function calculateBodyShape(shoulders, bust, waist, hips) {
-
-  // Use the wider upper-body measurement as the top anchor
   const upperBody = Math.max(shoulders, bust);
-
-  // Calculate differences
   const waistToUpperDiff = upperBody - waist;
   const waistToHipsDiff = hips - waist;
   const upperToHipsDiff = Math.abs(upperBody - hips);
 
-   // 1. Midsection Dominant (Apple / Diamond)
   if (waist > upperBody && waist > hips) {
-    // Diamond has noticeably narrower shoulders/bust than the waist
     if (waist - upperBody >= 3 && waist - hips >= 3) {
       return "Diamond";
     }
     return "Apple (Oval)";
   }
 
-  // 2. Hourglass Variations (Waist is significantly smaller than both top and bottom)
   if (waistToUpperDiff >= 7 && waistToHipsDiff >= 7) {
     if (bust - hips >= 2) {
       return "Top Hourglass";
@@ -28,27 +25,45 @@ function calculateBodyShape(shoulders, bust, waist, hips) {
     return "Hourglass";
   }
 
-  // 3. Bottom Heavy (Pear / Spoon)
   if (hips - upperBody >= 3) {
-    // Spoon features a sharply defined waist despite wider hips
     if (hips - waist >= 7) {
       return "Spoon";
     }
     return "Pear (Triangle)";
   }
 
-  // 4. Top Heavy (Inverted Triangle)
   if (upperBody - hips >= 3) {
     return "Inverted Triangle";
   }
 
-  // 5. Balanced / Straight (Rectangle)
   if (upperToHipsDiff < 3 && waistToUpperDiff < 7 && waistToHipsDiff < 7) {
     return "Rectangle (Straight)";
   }
 
   return "Balanced / Custom Proportions";
 }
+
+if (bodyForm && responseBox) {
+  bodyForm.addEventListener('submit', function (event) {
+    event.preventDefault();
+
+    const unit = document.getElementById('measurement-unit').value;
+    const toCentimeters = value => unit === 'in' ? value * 2.54 : value;
+    const shoulders = toCentimeters(Number(document.getElementById('shoulder').value));
+    const bust = toCentimeters(Number(document.getElementById('bust').value));
+    const waist = toCentimeters(Number(document.getElementById('waist').value));
+    const hips = toCentimeters(Number(document.getElementById('hips').value));
+
+    if ([shoulders, bust, waist, hips].some(Number.isNaN)) {
+      responseBox.textContent = "Please enter valid measurements.";
+      return;
+    }
+
+    const shape = calculateBodyShape(shoulders, bust, waist, hips);
+    responseBox.textContent = `Your body shape is: ${shape}`;
+  });
+}
+
 
 function calculateFaceShape(faceLength,
   foreheadWidth,
