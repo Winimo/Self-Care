@@ -319,56 +319,127 @@ if (hairForm && HresponseBox) {
   });
 }
 
+const skinForm = document.getElementById('skinform');
+const SresponseBox = document.getElementById('SresponseBox');
+
 function calculateSkinProfile(skinTypeAnswers, toneScores, undertoneAnswers) {
-  // 1. Helper to find the most frequent category (used for Type & Undertone)
-  const getDominantTrait = (answers, fallback = "normal") => {
+  const typeLabels = {
+    "A": "Dry",
+    "B": "Oily",
+    "C": "Combination",
+    "D": "Normal"
+  };
+
+  const undertoneLabels = {
+    "X": "Cool",
+    "Y": "Warm",
+    "Z": "Neutral"
+  };
+
+  const getDominantTrait = (answers, fallback) => {
     if (!Array.isArray(answers) || answers.length === 0) return fallback;
-    
     const counts = answers.reduce((acc, val) => {
       acc[val] = (acc[val] || 0) + 1;
       return acc;
     }, {});
-
     return Object.keys(counts).reduce((a, b) => (counts[a] >= counts[b] ? a : b));
   };
 
-  // 2. Determine Skin Type (with optional "Sensitive" flag)
-  const isSensitive = skinTypeAnswers.includes("sensitive");
-  const coreTypeAnswers = skinTypeAnswers.filter(ans => ans !== "sensitive");
-  const primaryType = getDominantTrait(coreTypeAnswers, "normal");
+  // 1. Skin Type + Sensitivity Flag
+  const isSensitive = skinTypeAnswers.includes("E");
+  const coreTypes = skinTypeAnswers.filter(ans => typeLabels[ans]);
+  const primaryCode = getDominantTrait(coreTypes, "D");
+  const primaryType = typeLabels[primaryCode] || "Normal";
 
-  // 3. Determine Surface Tone (0–4 pts addition via Fitzpatrick Scale)
+  // 2. Surface Tone (0–28 points across 7 questions)
   const totalToneScore = toneScores.reduce((sum, pts) => sum + pts, 0);
   let fitzpatrick = {};
 
-  if (totalToneScore <= 7) {
+  if (totalToneScore <= 5) {
     fitzpatrick = { level: "Type I", label: "Very Fair" };
-  } else if (totalToneScore <= 16) {
+  } else if (totalToneScore <= 11) {
     fitzpatrick = { level: "Type II", label: "Fair" };
-  } else if (totalToneScore <= 25) {
+  } else if (totalToneScore <= 17) {
     fitzpatrick = { level: "Type III", label: "Medium" };
-  } else if (totalToneScore <= 30) {
+  } else if (totalToneScore <= 23) {
     fitzpatrick = { level: "Type IV", label: "Olive / Tan" };
   } else {
     fitzpatrick = { level: "Type V - VI", label: "Dark / Deep" };
   }
 
-  // 4. Determine Undertone
-  const undertone = getDominantTrait(undertoneAnswers, "neutral");
+  // 3. Undertone
+  const undertoneCode = getDominantTrait(undertoneAnswers, "Z");
+  const undertone = undertoneLabels[undertoneCode] || "Neutral";
 
-  // 5. Return the combined profile
   return {
-    skinType: {
-      primary: primaryType,
-      sensitive: isSensitive,
-      display: isSensitive ? `${primaryType} (Sensitive)` : primaryType
-    },
-    skinTone: {
-      score: totalToneScore,
-      fitzpatrickLevel: fitzpatrick.level,
-      depthLabel: fitzpatrick.label
-    },
+    skinType: isSensitive ? `${primaryType} (Sensitive)` : primaryType,
+    skinTone: `${fitzpatrick.label} (${fitzpatrick.level})`,
     undertone: undertone,
-    summary: `${fitzpatrick.label} (${fitzpatrick.level}) | ${undertone} undertone | ${primaryType} skin`
+    summary: `${fitzpatrick.label} (${fitzpatrick.level}) | ${undertone} undertone | ${isSensitive ? `${primaryType} (Sensitive)` : primaryType} skin`
   };
+}
+
+if (skinForm && SresponseBox) {
+  const choiceGroupsS = skinForm.querySelectorAll('.radio-group[data-required="true"]');
+
+  skinForm.addEventListener('submit', function (event) {
+    event.preventDefault();
+
+    choiceGroupsS.forEach(function (group) {
+      if (group.querySelector('input:checked') === null) {
+        group.style.borderLeft = "3px solid red";
+        group.style.paddingLeft = "10px";
+      } else {
+        group.style.borderLeft = "none";
+        group.style.paddingLeft = "0";
+      }
+    });
+
+    const allRadios = skinForm.querySelectorAll('input[type="radio"]');
+    const uniqueGroups = new Set(Array.from(allRadios).map(r => r.name));
+    const checkedCount = skinForm.querySelectorAll('input[type="radio"]:checked').length;
+
+    if (checkedCount < uniqueGroups.size) {
+      const missingCount = uniqueGroups.size - checkedCount;
+      const message = `Please answer all questions before submitting. You have ${missingCount} unanswered question(s) (${checkedCount}/${uniqueGroups.size} completed).`;
+
+      alert(message);
+      SresponseBox.textContent = message;
+      return;
+    }
+
+    // Collect Skin Type answers (handles comma-separated values like "A, B, C, D")
+    const skinTypeAnswers = [];
+    skinForm.querySelectorAll('input[name^="skintype"]:checked').forEach(input => {
+      input.value.split(',').map(v => v.trim()).forEach(val => skinTypeAnswers.push(val));
+    });
+
+    // Collect Skin Tone numeric scores (averages multi-value options like "1, 2, 3, 4")
+    const toneScores = [];
+    skinForm.querySelectorAll('input[name^="skintone"]:checked').forEach(input => {
+      const nums = input.value.split(',').map(v => Number(v.trim()));
+      const avg = nums.reduce((a, b) => a + b, 0) / nums.length;
+      toneScores.push(avg);
+    });
+
+    // Collect Undertone answers
+    const undertoneAnswers = [];
+    skinForm.querySelectorAll('input[name^="skinundertone"]:checked').forEach(input => {
+      input.value.split(',').map(v => v.trim()).forEach(val => undertoneAnswers.push(val));
+    });
+
+    try {
+      const skinProfile = calculateSkinProfile(skinTypeAnswers, toneScores, undertoneAnswers);
+      SresponseBox.innerHTML = `
+        <strong>Your Skin Profile: ${skinProfile.summary}</strong>
+        <ul>
+          <li><strong>Skin Type:</strong> ${skinProfile.skinType}</li>
+          <li><strong>Surface Tone:</strong> ${skinProfile.skinTone}</li>
+          <li><strong>Undertone:</strong> ${skinProfile.undertone}</li>
+        </ul>
+      `;
+    } catch (error) {
+      SresponseBox.textContent = error.message;
+    }
+  });
 }
