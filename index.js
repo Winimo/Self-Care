@@ -66,6 +66,8 @@ if (bodyForm && responseBox) {
 
 
 const faceForm = document.getElementById('faceform');
+const choiceGroups = faceForm.querySelectorAll('.radio-group[data-required="true"]');
+const FresponseBox = document.getElementById('FresponseBox');
 function calculateFaceShape(faceLength,
   foreheadWidth,
   cheekboneWidth,
@@ -146,7 +148,7 @@ function calculateFaceShape(faceLength,
     isRoughlyEqual(foreheadWidth, cheekboneWidth) && 
     isRoughlyEqual(cheekboneWidth, jawlineWidth)
   ) {
-    return isRound ? "Rectangle" : "Oblong";
+    return isRound ? "Oblong" : "Rectangle";
   }
 
   // Oval Fallback (Longer face length than cheekbones/forehead/jawline, Forehead is longer than jawline, Forehead is shorter than cheekbones)
@@ -156,6 +158,40 @@ function calculateFaceShape(faceLength,
 
   return "Oval"; 
 }
+if(faceForm && FresponseBox) {
+  faceForm.addEventListener('submit', function (event) {
+    event.preventDefault();
+    const unit = document.getElementById('measurement-unit').value;
+    const toCentimeters = value => unit === 'in' ? value * 2.54 : value;
+    const foreheadWidth = toCentimeters(Number(document.getElementById('foreheadWidth').value));
+    const cheekboneWidth = toCentimeters(Number(document.getElementById('cheekboneWidth').value));
+    const jawlineWidth = toCentimeters(Number(document.getElementById('jawlineWidth').value));
+    const faceLength = toCentimeters(Number(document.getElementById('faceLength').value));
+    const roundValue = document.querySelector('input[name="round"]:checked')?.value;
+    const isRound = roundValue === "true";
+
+    let completedCount = 0;
+    choiceGroups.forEach(function(group) {
+      const radioOption = group.querySelector('input:checked');
+      if (radioOption !== null) {
+        completedCount++;
+      }
+    });
+
+    if ([foreheadWidth, cheekboneWidth, jawlineWidth, faceLength].some(val => Number.isNaN(val) || val <= 0)) {
+      FresponseBox.textContent = "Please enter valid measurements.";
+      return;
+    }
+    if (completedCount < choiceGroups.length) {
+      FresponseBox.textContent = "Please answer all Yes/No and multiple-choice questions.";
+      return;
+    }
+
+    const shape = calculateFaceShape(faceLength, foreheadWidth, cheekboneWidth, jawlineWidth, isRound);
+    FresponseBox.textContent = `Your face shape is: ${shape}`;
+  });
+}
+
 
 const hairtype1 = document.getElementByID('hairtype1');
 const hairporo = document.getElementByID('hairporo');

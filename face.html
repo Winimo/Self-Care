@@ -109,22 +109,32 @@
             <iframe width="560" height="315" src="https://www.youtube.com/embed/Wf-doWlj0hY?si=T3jjjDVgMVOCZW21" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
             <form id="faceform">
                 <fieldset class="facefield">
+                    <label for="measurement-unit" class="measure">Measurement unit</label><br>
+                <select id="measurement-unit" class="measurement-unit" required>
+                    <option value="cm" selected>Centimeters (cm)</option>
+                    <option value="in">Inches (in)</option>
+                </select><br><br>
                     <label for="foreheadWidth" class="measure">Forehead Width</label><br>
-                    <input required type="number" id="foreheadWidth" class="measures" placeholder="Forehead"><br>
+                    
+                    <input required type="number" step="any" id="foreheadWidth" class="measures" placeholder="Forehead"><br>
                     <label for="cheekboneWidth" class="measure">Cheekbone Width</label><br>
-                    <input required type="number" id="cheekboneWidth" class="measures" placeholder="Cheekbone"><br>
+                    <input required type="number" step="any" id="cheekboneWidth" class="measures" placeholder="Cheekbone"><br>
                     <label for="jawlineWidth" class="measure">Jawline Width</label><br>
-                    <input required type="number" id="jawlineWidth" class="measures" placeholder="Jawline"><br>
+                    <input required type="number" step="any" id="jawlineWidth" class="measures" placeholder="Jawline"><br>
                     <label for="faceLength" class="measure">Face Length</label><br>
-                    <input required type="number" id="faceLength" class="measures" placeholder="Face Length"><br>
-                    <label for="sharp" class="measure">Are your jawline and chin round?</label><br>
-                    <input required type="radio" id="true" class="measures" value="true">Yes<br>
-                    <input required type="radio" id="somewhat" class="measures" value="somewhat">Somewhat<br>
-                    <input required type="radio" id="false" class="measures" value="false">No<br>
-                    <button type="submit" class="submit">Submit</button>
+                    <input required type="number" step="any" id="faceLength" class="measures" placeholder="Face Length"><br>
+                    <div class="radio-group" data-required="true">
+                        <label for="sharp" class="measure">Are your jawline and chin round?</label><br>
+                        <label><input type="radio" name="round" class="measures" value="true">Yes<br></label>
+                        <label><input type="radio" name="round" class="measures" value="somewhat">Somewhat<br></label>
+                        <label><input type="radio" name="round" class="measures" value="false">No<br></label>
+                    </div>
+                    <button type="submit" class="Fsubmit">Submit</button>
+                    <div><p id="FresponseBox"></p></div>
                 </fieldset>
             </form>
         </section>
+        <script src="index.js"></script>
     </body>
     <footer class="footer"><p>&#169 2026 BeautiYou | Designed by WINIMO</p></footer>
 </html>

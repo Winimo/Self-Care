@@ -549,6 +549,19 @@ body-content{
     border: 1px solid #ccc;
     border-radius: 10px;
 }
+.Fsubmit{
+    font-size: 20px;
+    font-weight: 500;
+    cursor: pointer;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+}
+.Fsubmit:hover {
+  background: linear-gradient(135deg, #66b3ff, #3399ff);
+  box-shadow: 0 6px 14px rgba(0, 123, 255, 0.3);
+  transform: translateY(-2px);
+}
 .submit{
     font-size: 20px;
     font-weight: 500;
@@ -720,6 +733,11 @@ body-content{
     margin-top: 50px;
 }
 #responseBox {
+    font-size: 30px;
+    margin-top: 20px;
+    color: #000;
+}
+#FresponseBox {
     font-size: 30px;
     margin-top: 20px;
     color: #000;
