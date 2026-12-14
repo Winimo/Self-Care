@@ -247,78 +247,103 @@
         </div>
         </ol>
         </div>
-        <section class="skinform">
-            <form class="skinform1">
+        <section>
+            <form id="skinform">
                 <fieldset class="skinfield">
                     <legend class="skint">Skin Type</legend>
-                    <p>Wash your face gently with a mild, non-stripping cleanser..</p>
-                    <p>Do not apply any serums, toners, or moisturizers.</p>
-                    <p> Wait 30 to 60 minutes and check how your skin looks and feels.</p>
-                    <label for="skintype1" class="skintt">How does your skin feel after washing?</label><br>
-                    <input type="radio" name="skin" id="skintype1" value="A">Tight, rough, or flaky<br>
-                    <input type="radio" name="skin" id="skintype1" value="B">Shiny or greasy all over<br>
-                    <input type="radio" name="skin" id="skintype1" value="C">Shiny on the forehead, nose, and chin (T-zone), but normal or dry on the cheeks<br>
-                    <input type="radio" name="skin" id="skintype1" value="D">Comfortable, smooth, and balanced<br>
-                    <label for="skintype2" class="skintt">How does your skin react to products, weather, or touch?</label><br>
-                    <input type="radio" name="skin" id="skintype2" value="E">Redness, burning, itching, or stinging<br>
-                    <input type="radio" name="skin" id="skintype2" value="A to D">I have a combination of the above skin types<br>
+                    <p class="skintt">Wash your face gently with a mild, non-stripping cleanser..</p>
+                    <p class="skintt">Do not apply any serums, toners, or moisturizers.</p>
+                    <p class="skintt">Wait 30 to 60 minutes and check how your skin looks and feels.</p>
+                    <div class="radio-group" data-required="true">
+                    <p class="skintt">How does your skin feel after washing?</p>
+                    <label><input type="radio" name="skintype1" value="A">Tight, rough, or flaky</label><br>
+                    <label><input type="radio" name="skintype1" value="B">Shiny or greasy all over</label><br>
+                    <label><input type="radio" name="skintype1" value="C">Shiny on the forehead, nose, and chin (T-zone), but normal or dry on the cheeks</label><br>
+                    <label><input type="radio" name="skintype1" value="D">Comfortable, smooth, and balanced</label><br>
+                    </div>
+                    <div class="radio-group" data-required="true">
+                    <p class="skintt">How does your skin react to products, weather, or touch?</p>
+                    <label><input type="radio" name="skintype2" value="E">Redness, burning, itching, or stinging</label><br>
+                    <label><input type="radio" name="skintype2" value="A, B, C, D">I have a combination of the above skin types</label><br>
+                    </div>
                     </fieldset>
                     <fieldset class="skinfield">
                     <legend class="skint">Skin Tone</legend>
-                    <label for="skintone1" class="skintt">What is your natural eye color?</label><br>
-                    <input type="radio" name="skin" id="skintone1" value="0">Light blue, light green, or light gray<br>
-                    <input type="radio" name="skin" id="skintone1" value="1">Blue, green or gray<br>
-                    <input type="radio" name="skin" id="skintone1" value="2">Hazel or light brown<br>
-                    <input type="radio" name="skin" id="skintone1" value="3">Dark brown<br>
-                    <input type="radio" name="skin" id="skintone1" value="4">Brownish black<br>
-                    <label for="skintone2" class="skintt">What is your natural hair color?</label><br>
-                    <input type="radio" name="skin" id="skintone2" value="0">Red or light blonde<br>
-                    <input type="radio" name="skin" id="skintone2" value="1">Blonde<br>
-                    <input type="radio" name="skin" id="skintone2" value="2">Dark blonde or light brown<br>
-                    <input type="radio" name="skin" id="skintone2" value="3">Dark brown<br>
-                    <input type="radio" name="skin" id="skintone2" value="4">Black<br>
-                    <label for="skintone3" class="skintt">What is the color of your skin on unexposed areas?</label><br>
-                    <input type="radio" name="skin" id="skintone3" value="0">Reddish / pinkish<br>
-                    <input type="radio" name="skin" id="skintone3" value="1">Very pale<br>
-                    <input type="radio" name="skin" id="skintone3" value="2">Pale with a beige tint<br>
-                    <input type="radio" name="skin" id="skintone3" value="3">Light brown or olive<br>
-                    <input type="radio" name="skin" id="skintone3" value="4">Dark brown to black<br>
-                    <label for="skintone4" class="skintt">Do you have freckles on unexposed areas?</label><br>
-                    <input type="radio" name="skin" id="skintone4" value="0">Yes<br>
-                    <input type="radio" name="skin" id="skintone4" value="1 - 4">No<br>
-                    <label for="skintone5" class="skintt">How does your skin react to the sun without protection?</label><br>
-                    <input type="radio" name="skin" id="skintone5" value="0">I instantly burn, blister, and peel<br>
-                    <input type="radio" name="skin" id="skintone5" value="1">Bistering followed by peeling<br>
-                    <input type="radio" name="skin" id="skintone5" value="2">Burns sometimes followedby peeling<br>
-                    <input type="radio" name="skin" id="skintone5" value="3">Burns minimally<br>
-                    <input type="radio" name="skin" id="skintone5" value="4">Never<br>
-                    <label for="skintone6" class="skintt">To what degree do you turn brown?</label><br>
-                    <input type="radio" name="skin" id="skintone6" value="0">Not at all<br>
-                    <input type="radio" name="skin" id="skintone6" value="1">Light color tan<br>
-                    <input type="radio" name="skin" id="skintone6" value="2">Reasonable tan<br>
-                    <input type="radio" name="skin" id="skintone6" value="3">Tan very easily<br>
-                    <input type="radio" name="skin" id="skintone6" value="4">Turn dark brown quickly<br>
-                    <label for="skintone7" class="skintt">How sensitive is your face to the sun?</label><br>
-                    <input type="radio" name="skin" id="skintone7" value="0">Extremely sensitive<br>
-                    <input type="radio" name="skin" id="skintone7" value="1">Sensitive<br>
-                    <input type="radio" name="skin" id="skintone7" value="2">Normal<br>
-                    <input type="radio" name="skin" id="skintone7" value="3">Resistant<br>
-                    <input type="radio" name="skin" id="skintone7" value="4">Very resistant<br>
+                    <div class="radio-group" data-required="true">
+                    <p class="skintt">What is your natural eye color?</p>
+                    <label><input type="radio" name="skintone1" value="0">Light blue, light green, or light gray</label><br>
+                    <label><input type="radio" name="skintone1" value="1">Blue, green or gray</label><br>
+                    <label><input type="radio" name="skintone1" value="2">Hazel or light brown</label><br>
+                    <label><input type="radio" name="skintone1" value="3">Dark brown</label><br>
+                    <label><input type="radio" name="skintone1" value="4">Brownish black</label><br>
+                    </div>
+                    <div class="radio-group" data-required="true">
+                    <p class="skintt">What is your natural hair color?</p>
+                    <label><input type="radio" name="skintone2" value="0">Red or light blonde</label><br>
+                    <label><input type="radio" name="skintone2" value="1">Blonde</label><br>
+                    <label><input type="radio" name="skintone2" value="2">Dark blonde or light brown</label><br>
+                    <label><input type="radio" name="skintone2" value="3">Dark brown</label><br>
+                    <label><input type="radio" name="skintone2" value="4">Black</label><br>
+                    </div>
+                    <div class="radio-group" data-required="true">
+                    <p class="skintt">What is the color of your skin on unexposed areas?</p>
+                    <label><input type="radio" name="skintone3" value="0">Reddish / pinkish</label><br>
+                    <label><input type="radio" name="skintone3" value="1">Very pale</label><br>
+                    <label><input type="radio" name="skintone3" value="2">Pale with a beige tint</label><br>
+                    <label><input type="radio" name="skintone3" value="3">Light brown or olive</label><br>
+                    <label><input type="radio" name="skintone3" value="4">Dark brown to black</label><br>
+                    </div>
+                    <div class="radio-group" data-required="true">
+                    <p class="skintt">Do you have freckles on unexposed areas?</p>
+                    <label><input type="radio" name="skintone4" value="0">Yes</label><br>
+                    <label><input type="radio" name="skintone4" value="1, 2, 3, 4">No</label><br>
+                    </div>
+                    <div class="radio-group" data-required="true">
+                    <p class="skintt">How does your skin react to the sun without protection?</p>
+                    <label><input type="radio" name="skintone5" value="0">I instantly burn, blister, and peel</label><br>
+                    <label><input type="radio" name="skintone5" value="1">Bistering followed by peeling</label><br>
+                    <label><input type="radio" name="skintone5" value="2">Burns sometimes followedby peeling</label><br>
+                    <label><input type="radio" name="skintone5" value="3">Burns minimally</label><br>
+                    <label><input type="radio" name="skintone5" value="4">Never</label><br>
+                    </div>
+                    <div class="radio-group" data-required="true">
+                    <p class="skintt">To what degree do you turn brown?</p>
+                    <label><input type="radio" name="skintone6" value="0">Not at all</label><br>
+                    <label><input type="radio" name="skintone6" value="1">Light color tan</label><br>
+                    <label><input type="radio" name="skintone6" value="2">Reasonable tan</label><br>
+                    <label><input type="radio" name="skintone6" value="3">Tan very easily</label><br>
+                    <label><input type="radio" name="skintone6" value="4">Turn dark brown quickly</label><br>
+                    </div>
+                    <div class="radio-group" data-required="true">
+                    <p class="skintt">How sensitive is your face to the sun?</p>
+                    <label><input type="radio" name="skintone7" value="0">Extremely sensitive</label><br>
+                    <label><input type="radio" name="skintone7" value="1">Sensitive</label><br>
+                    <label><input type="radio" name="skintone7" value="2">Normal</label><br>
+                    <label><input type="radio" name="skintone7" value="3">Resistant</label><br>
+                    <label><input type="radio" name="skintone7" value="4">Very resistant</label><br>
+                    </div>
                     </fieldset>
                     <fieldset  class="skinfield">
                     <legend class="skint">Skin Undertone</legend>
-                    <label for="skinundertone1" class="skintt"> What color do you turn when you are embarrassed, angry, or overheated?</label><br>
-                    <input type="radio" name="skin" id="skinundertone1" value="X">Bright pink or red<br>
-                    <input type="radio" name="skin" id="skinundertone1" value="Y or Z">Hardly any change or a deeper warm flush<br>
-                    <label for="skinundertone2" class="skintt">How does foundation typically look on your face after it dries?</label><br>
-                    <input type="radio" name="skin" id="skinundertone2" value="Y">Ashy, gray, or chalky<br>
-                    <input type="radio" name="skin" id="skinundertone2" value="X or Z">Orange, yellow, or muddy<br>
-                    <label for="skinundertone3" class="skintt">What happens when you wear a neutral beige or gray shirt?</label><br>
-                    <input type="radio" name="skin" id="skinundertone3" value="Y">Gray makes me look washed out, but beige looks great<br>
-                    <input type="radio" name="skin" id="skinundertone3" value="X">Beige makes me look tired, but gray looks crisp<br>
-                    <input type="radio" name="skin" id="skinundertone3" value="Z">Both gray and beige look effortlessly fine<br>
-                    <button type="submit" class="skinsubmit">Submit</button>
-                </fieldset>       
+                    <div class="radio-group" data-required="true">
+                    <p class="skintt"> What color do you turn when you are embarrassed, angry, or overheated?</p>
+                    <label><input type="radio" name="skinundertone1" value="X">Bright pink or red</label><br>
+                    <label><input type="radio" name="skinundertone1" value="Y , Z">Hardly any change or a deeper warm flush</label><br>
+                    </div>
+                    <div class="radio-group" data-required="true">
+                    <p class="skintt">How does foundation typically look on your face after it dries?</p>
+                    <label><input type="radio" name="skinundertone2" value="Y">Ashy, gray, or chalky</label><br>
+                    <label><input type="radio" name="skinundertone2" value="X, Z">Orange, yellow, or muddy</label><br>
+                    </div>
+                    <div class="radio-group" data-required="true">
+                    <p class="skintt">What happens when you wear a neutral beige or gray shirt?</p>
+                    <label><input type="radio" name="skinundertone3" value="Y">Gray makes me look washed out, but beige looks great</label><br>
+                    <label><input type="radio" name="skinundertone3" value="X">Beige makes me look tired, but gray looks crisp</label><br>
+                    <label><input type="radio" name="skinundertone3" value="Z">Both gray and beige look effortlessly fine</label><br>
+                    </div>
+                </fieldset>  
+                <button type="submit" class="skinsubmit">Submit</button>
+                <div id="SresponseBox"></div>     
             </form>
         </section>
     </body> 
