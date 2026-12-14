@@ -636,10 +636,10 @@ body-content{
     height: 300px;
     width: 300px;
 }
-.hairform{
+#hairform{
     font-size: 25px;
     display: grid;
-    place-items: center;
+    margin: 20px 20px 0 20px;
 }
 .hairfield{
     background-color: pink;
@@ -647,23 +647,28 @@ body-content{
     border: 1px solid #ccc;
     border-radius: 10px;
 }
-.hairform1 {
-    font-size: 25px;
-    margin: 20px 0 0 0;
-}
 .hairt{
-    font-size: 30px;
-    margin-bottom: 0; 
+    font-size: 30px; 
     font-weight: bold;
 }
 .hairtt{
-    margin-top: 100px; 
+    margin: 20px 20px 0 0; 
     font-weight: bold;
 }
 .hairsubmit{
     font-size: 20px;
-    padding: 10px 20px;
-    margin-top: 50px;
+    font-weight: 500;
+    cursor: pointer;
+    border: none;
+    padding: 6px 12px; /* Top/bottom, Left/right */
+    width: 80px;
+  height: 30px;
+    border-radius: 8px;
+}
+.hairsubmit:hover {
+  background: linear-gradient(135deg, #66b3ff, #3399ff);
+  box-shadow: 0 6px 14px rgba(0, 123, 255, 0.3);
+  transform: translateY(-2px);
 }
 .skinimg{
     width: 1350px;
@@ -738,6 +743,11 @@ body-content{
     color: #000;
 }
 #FresponseBox {
+    font-size: 30px;
+    margin-top: 20px;
+    color: #000;
+}
+#HresponseBox {
     font-size: 30px;
     margin-top: 20px;
     color: #000;

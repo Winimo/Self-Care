@@ -204,126 +204,172 @@
         width="560" height="315" src="https://www.youtube.com/embed/TxvBNsSKid0?si=Um6zJkNDK6fdVXgz" alt="Hair Thickness" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
         </ol>
     </div>
-    <section class="hairform">
-        <form class="hairform1">
+    <section>
+        <form id="hairform">
             <fieldset class="hairfield">
                 <legend class="hairt">Hair Type</legend>
-                <label for="hairtype" class="hairtt">What shape does a single strand of your hair make when it dries naturally?</label><br>
-                <input type="radio" id="hairtype" name="hairtype" value="1A">It is pin-straight, silky<br>
-                <input type="radio" id="hairtype" name="hairtype" value="1B">It is straight with slight body<br>
-                <input type="radio" id="hairtype" name="hairtype" value="1C">It is straight with coarse texture and slight bend<br>
-                <input type="radio" id="hairtype" name="hairtype" value="2A">It has loose, barely-there 'S' waves<br>
-                <input type="radio" id="hairtype" name="hairtype" value="2B">It has defined 'S' waves starting mid-length<br>
-                <input type="radio" id="hairtype" name="hairtype" value="2C">It has thick, defined waves prone to frizz<br>
-                <input type="radio" id="hairtype" name="hairtype" value="3A">It has loose, large sidewalk-chalk-sized loops<br>
-                <input type="radio" id="hairtype" name="hairtype" value="3B">It has springy ringlets the size of a marker<br>
-                <input type="radio" id="hairtype" name="hairtype" value="3C">It has tight corkscrews the size of a pencil<br>
-                <input type="radio" id="hairtype" name="hairtype" value="4A">It has defined, tight S-shaped coils<br>
-                <input type="radio" id="hairtype" name="hairtype" value="4B">It has sharp Z-angled zig-zags with less definition<br>
-                <input type="radio" id="hairtype" name="hairtype" value="4C">It has tightly packed coils with maximum shrinkage<br>
-                <label for="hairtype" class="hairtt">Where does the wave or curl pattern actually begin on your head?</label><br>
-                <input type="radio" id="hairtype" name="hairtype2" value="1A">My hair lies completely flat against the scalp from the root all the way down to the ends<br>
-                <input type="radio" id="hairtype" name="hairtype2" value="1B">My hair grows straight from the root but has slightly thicker strands that create natural volume at the crown<br>
-                <input type="radio" id="hairtype" name="hairtype2" value="1C">My hair grows straight down from the root with significant thickness and body<br>
-                <input type="radio" id="hairtype" name="hairtype2" value="2A and 2B">My pattern typically begins mid-length, around ear or cheekbone level<br>
-                <input type="radio" id="hairtype" name="hairtype2" value="2C">My pattern starts much higher, usually an inch or two below the roots<br>
-                <input type="radio" id="hairtype" name="hairtype2" value="3A - 3C">My pattern starts directly at the root or within the first half-inch of growth<br>
-                <input type="radio" id="hairtype" name="hairtype2" value="4A - 4C">My pattern begins inside the scalp at the follicle and emerges already coiled or angled<br>
-                <label for="hairtype" class="hairtt">How much shorter does your hair look when it dries compared to when it is wet?</label><br>
-                <input type="radio" id="hairtype" name="hairtype3" value="4A - 4C">Significantly shorter<br>
-                <input type="radio" id="hairtype" name="hairtype3" value="3A - 3C">Moderately shorter<br>
-                <input type="radio" id="hairtype" name="hairtype3" value="2A - 2C">Slightly shorter<br>
-                <input type="radio" id="hairtype" name="hairtype3" value="1A - 1C">No change<br>
-                <label for="hairtype" class="hairtt">Does your hair tend to grow outward and upward rather than downward?</label><br>
-                <input type="radio" id="hairtype" name="hairtype4" value="1A - 2C">Grows straight downward<br>
-                <input type="radio" id="hairtype" name="hairtype4" value="3A and 3B">Grows downward with side volume<br>
-                <input type="radio" id="hairtype" name="hairtype4" value="3C">Grows both outward and downward<br>
-                <input type="radio" id="hairtype" name="hairtype4" value="4A - 4C">Grows both upward and outward<br>
+                <div class="radio-group" data-required="true">
+                <p class="hairtt">What shape does a single strand of your hair make when it dries naturally?</p>
+                <label><input type="radio" name="hairtype1" value="1A"> It is pin-straight, silky</label><br>
+                <label><input type="radio" name="hairtype1" value="1B"> It is straight with slight body</label><br>
+                <label><input type="radio" name="hairtype1" value="1C"> It is straight with coarse texture and slight bend</label><br>
+                <label><input type="radio" name="hairtype1" value="2A"> It has loose, barely-there 'S' waves</label><br>
+                <label><input type="radio" name="hairtype1" value="2B"> It has defined 'S' waves starting mid-length</label><br>
+                <label><input type="radio" name="hairtype1" value="2C"> It has thick, defined waves prone to frizz</label><br>
+                <label><input type="radio" name="hairtype1" value="3A"> It has loose, large sidewalk-chalk-sized loops</label><br>
+                <label><input type="radio" name="hairtype1" value="3B"> It has springy ringlets the size of a marker</label><br>
+                <label><input type="radio" name="hairtype1" value="3C"> It has tight corkscrews the size of a pencil</label><br>
+                <label><input type="radio" name="hairtype1" value="4A"> It has defined, tight S-shaped coils</label><br>
+                <label><input type="radio" name="hairtype1" value="4B"> It has sharp Z-angled zig-zags with less definition</label><br>
+                <label><input type="radio" name="hairtype1" value="4C"> It has tightly packed coils with maximum shrinkage</label><br>
+                </div>
+                <div class="radio-group" data-required="true">
+                <p class="hairtt">Where does the wave or curl pattern actually begin on your head?</p>
+                <label><input type="radio" name="hairtype2" value="1A">My hair lies completely flat against the scalp from the root all the way down to the ends</label><br>
+                <label><input type="radio" name="hairtype2" value="1B">My hair grows straight from the root but has slightly thicker strands that create natural volume at the crown</label><br>
+                <label><input type="radio" name="hairtype2" value="1C">My hair grows straight down from the root with significant thickness and body</label><br>
+                <label><input type="radio" name="hairtype2" value="2A, 2B">My pattern typically begins mid-length, around ear or cheekbone level</label><br>
+                <label><input type="radio" name="hairtype2" value="2C">My pattern starts much higher, usually an inch or two below the roots</label><br>
+                <label><input type="radio" name="hairtype2" value="3A, 3B, 3C">My pattern starts directly at the root or within the first half-inch of growth</label><br>
+                <label><input type="radio" name="hairtype2" value="4A, 4B, 4C">My pattern begins inside the scalp at the follicle and emerges already coiled or angled</label><br>
+                </div>
+                <div class="radio-group" data-required="true">
+                <p class="hairtt">How much shorter does your hair look when it dries compared to when it is wet?</p>
+                <label><input type="radio" name="hairtype3" value="4A, 4B, 4C">Significantly shorter</label><br>
+                <label><input type="radio" name="hairtype3" value="3A, 3B, 3C">Moderately shorter</label><br>
+                <label><input type="radio" name="hairtype3" value="2A, 2B, 2C">Slightly shorter</label><br>
+                <label><input type="radio" name="hairtype3" value="1A, 1B, 1C">No change</label><br>
+                </div>
+                <div class="radio-group" data-required="true">
+                <p class="hairtt">Does your hair tend to grow outward and upward rather than downward?</p>
+                <label><input type="radio" name="hairtype4" value="1A, 1B, 1C,2A, 2B,2C">Grows straight downward</label><br>
+                <label><input type="radio" name="hairtype4" value="3A, 3B">Grows downward with side volume</label><br>
+                <label><input type="radio" name="hairtype4" value="3C">Grows both outward and downward</label><br>
+                <label><input type="radio" name="hairtype4" value="4A, 4B, 4C">Grows both upward and outward</label><br>
+                </div>
                 </fieldset>
                 <fieldset  class="hairfield">
                 <legend class="hairt">Hair Porosity</legend>
-                <label for="hairporo" class="hairtt">When you apply water to your hair, how quickly does it absorb?</label><br>
-                <input type="radio" id="hairporo" name="hairporo1" value="LP">Slowly - Water beads up on the surface<br>
-                <input type="radio" id="hairporo" name="hairporo1" value="MP">Moderately - Water absorbs at a normal rate<br>
-                <input type="radio" id="hairporo" name="hairporo1" value="HP">Quickly - Water is absorbed almost immediately<br>
-                <label for="hairporo" class="hairtt">How fast does your hair air-dry?</label><br>
-                <input type="radio" id="hairporo" name="hairporo2" value="LP">Slowly<br>
-                <input type="radio" id="hairporo" name="hairporo2" value="MP">Moderately<br>
-                <input type="radio" id="hairporo" name="hairporo2" value="HP">Quickly<br>
-                <label for="hairporo" class="hairtt">Do hair products sit on top of your hair or do they vanish instantly?</label><br>
-                <input type="radio" id="hairporo" name="hairporo3" value="LP">The products create easy buildup, weigh my hair down or look like a white film on my strands<br>
-                <input type="radio" id="hairporo" name="hairporo3" value="MP">The products absorb at a normal rate<br>
-                <input type="radio" id="hairporo" name="hairporo3" value="HP">My hair "drinks up" product but still feels dry shortly after instantly<br>
-                <label for="hairporo" class="hairtt">How does your hair react to heavy butters and oils?</label><br>
-                <input type="radio" id="hairporo" name="hairporo4" value="HP">Well - It responds positively to the products<br>
-                <input type="radio" id="hairporo" name="hairporo4" value="MP">It responds moderately to the products<br>
-                <input type="radio" id="hairporo" name="hairporo4" value="LP">Poorly - It doesn't respond well to the products<br>
-                <label for="hairporo" class="hairtt">When you slide a single strand of hair between your fingers from the tip down to the root, how does it feel?</label><br>
-                <input type="radio" id="hairporo" name="hairporo5" value="LP">Smooth - It feels soft and slippery<br>
-                <input type="radio" id="hairporo" name="hairporo5" value="MP">Moderate - It feels slightly rough or uneven<br>
-                <input type="radio" id="hairporo" name="hairporo5" value="HP">Rough - It feels bumpy or coarse<br>
-                <label for="hairporo" class="hairtt">Does your hair frizz instantly when exposed to humidity?</label><br>
-                <input type="radio" id="hairporo" name="hairporo6" value="HP">Yes<br>
-                <input type="radio" id="hairporo" name="hairporo6" value="MP">Moderately<br>
-                <input type="radio" id="hairporo" name="hairporo6" value="LP">No<br>
+                <div class="radio-group" data-required="true">
+                <p class="hairtt">When you apply water to your hair, how quickly does it absorb?</p>
+                <label><input type="radio" name="hairporo1" value="LP">Slowly - Water beads up on the surface</label><br>
+                <label><input type="radio" name="hairporo1" value="MP">Moderately - Water absorbs at a normal rate</label><br>
+                <label><input type="radio" name="hairporo1" value="HP">Quickly - Water is absorbed almost immediately</label><br>
+                </div>
+                <div class="radio-group" data-required="true">
+                <p class="hairtt">How fast does your hair air-dry?</p>
+                <label><input type="radio" name="hairporo2" value="LP">Slowly</label><br>
+                <label><input type="radio" name="hairporo2" value="MP">Moderately</label><br>
+                <label><input type="radio" name="hairporo2" value="HP">Quickly</label><br>
+                </div>
+                <div class="radio-group" data-required="true">
+                <p class="hairtt">Do hair products sit on top of your hair or do they vanish instantly?</p>
+                <label><input type="radio" name="hairporo3" value="LP">The products create easy buildup, weigh my hair down or look like a white film on my strands</label><br>
+                <label><input type="radio" name="hairporo3" value="MP">The products absorb at a normal rate</label><br>
+                <label><input type="radio" name="hairporo3" value="HP">My hair "drinks up" product but still feels dry shortly after instantly</label><br>
+                </div>
+                <div class="radio-group" data-required="true">
+                <p class="hairtt">How does your hair react to heavy butters and oils?</p>
+                <label><input type="radio" name="hairporo4" value="HP">Well - It responds positively to the products</label><br>
+                <label><input type="radio" name="hairporo4" value="MP">It responds moderately to the products</label><br>
+                <label><input type="radio" name="hairporo4" value="LP">Poorly - It doesn't respond well to the products</label><br>
+                </div>
+                <div class="radio-group" data-required="true">
+                <p class="hairtt">When you slide a single strand of hair between your fingers from the tip down to the root, how does it feel?</p>
+                <label><input type="radio" name="hairporo5" value="LP">Smooth - It feels soft and slippery</label><br>
+                <label><input type="radio" name="hairporo5" value="MP">Moderate - It feels slightly rough or uneven</label><br>
+                <label><input type="radio" name="hairporo5" value="HP">Rough - It feels bumpy or coarse</label><br>
+                </div>
+                <div class="radio-group" data-required="true">
+                <p class="hairtt">Does your hair frizz instantly when exposed to humidity?</p>
+                <label><input type="radio" name="hairporo6" value="HP">Yes</label><br>
+                <label><input type="radio" name="hairporo6" value="MP">Moderately</label><br>
+                <label><input type="radio" name="hairporo6" value="LP">No</label><br>
+                </div>
                 </fieldset>
                 <fieldset  class="hairfield">
                 <legend class="hairt">Hair Density</legend>
-                <label for="hairden" class="hairtt">How easily can you see your scalp when your hair is dry and resting naturally?</label><br>
-                <input type="radio" id="hairden" name="hairden" value="L">Easily - My scalp is clearly visible<br>
-                <input type="radio" id="hairden" name="hairden" value="M">Moderate - I see glimpses of my scalp only in certain spots<br>
-                <input type="radio" id="hairden" name="hairden" value="H">Barely - My scalp is mostly hidden unless you actively pull sections apart<br>
-                <label for="hairden" class="hairtt">How wide is your natural part line?</label><br>
-                <input type="radio" id="hairden" name="hairden" value="L">Very Wide - My part line is clearly visible and wide<br>
-                <input type="radio" id="hairden" name="hairden" value="M">Moderate - My part line is visible but not overly wide<br>
-                <input type="radio" id="hairden" name="hairden2" value="H">Narrow - My part line is barely visible<br>
-                <label for="hairden" class="hairtt">How big around is your ponytail when you gather all your hair at the crown?</label><br>
-                <input type="radio" id="hairden" name="hairden3" value="L">Small - Less than 2 inches(5 cm) in circumference<br>
-                <input type="radio" id="hairden" name="hairden3" value="M">Medium - About 2 to 3 inches (5-7.5 cm)  in circumference<br>
-                <input type="radio" id="hairden" name="hairden3" value="H">Large - More than 4 inches (10 cm) in circumference<br>
-                <label for="hairden" class="hairtt">How many times do you have to wrap a standard hair tie around your ponytail?</label><br>
-                <input type="radio" id="hairden" name="hairden4" value="H">Few - 1 to 2 times<br>
-                <input type="radio" id="hairden" name="hairden4" value="M">Moderate - 3 to 4 times<br>
-                <input type="radio" id="hairden" name="hairden4" value="L">Many - 5 or more times<br>
-                <label for="hairden" class="hairtt">How quickly do you go through a bottle of conditioner or styling cream?</label><br>
-                <input type="radio" id="hairden" name="hairden5" value="H">My hair requires significant product volume just to coat every strand, meaning I empty bottles fast<br>
-                <input type="radio" id="hairden" name="hairden5" value="M">Moderate<br>
-                <input type="radio" id="hairden" name="hairden5" value="L">My hair requires only a coin-sized amount before becoming over-saturated<br>
-                <label for="hairden" class="hairtt">Do heavy styling creams make your hair look flat and stringy?</label><br>
-                <input type="radio" id="hairden" name="hairden6" value="L">Yes - my hair lacks the strand volume to support heavy products, causing strands to clump together and expose more scalp<br>
-                <input type="radio" id="hairden" name="hairden6" value="M">Sometimes - my hair can handle some heavy products, but too much will weigh it down<br>
-                <input type="radio" id="hairden" name="hairden6" value="H">No - my hair thrives on heavier creams and gels to weigh down excess bulk<br>
+                <div class="radio-group" data-required="true">
+                <p class="hairtt">How easily can you see your scalp when your hair is dry and resting naturally?</p>
+                <label><input type="radio" name="hairden1" value="L">Easily - My scalp is clearly visible</label><br>
+                <label><input type="radio" name="hairden1" value="M">Moderate - I see glimpses of my scalp only in certain spots</label><br>
+                <label><input type="radio" name="hairden1" value="H">Barely - My scalp is mostly hidden unless you actively pull sections apart</label><br>
+                </div>
+                <div class="radio-group" data-required="true">
+                <p class="hairtt">How wide is your natural part line?</p>
+                <label><input type="radio" name="hairden2" value="L">Very Wide - My part line is clearly visible and wide</label><br>
+                <label><input type="radio" name="hairden2" value="M">Moderate - My part line is visible but not overly wide</label><br>
+                <label><input type="radio" name="hairden2" value="H">Narrow - My part line is barely visible</label><br>
+                </div>
+                <div class="radio-group" data-required="true">
+                <p class="hairtt">How big around is your ponytail when you gather all your hair at the crown?</p>
+                <label><input type="radio" name="hairden3" value="L">Small - Less than 2 inches(5 cm) in circumference</label><br>
+                <label><input type="radio" name="hairden3" value="M">Medium - About 2 to 3 inches (5-7.5 cm)  in circumference</label><br>
+                <label><input type="radio" name="hairden3" value="H">Large - More than 4 inches (10 cm) in circumference</label><br>
+                </div>
+                <div class="radio-group" data-required="true">
+                <p class="hairtt">How many times do you have to wrap a standard hair tie around your ponytail?</p>
+                <label><input type="radio" name="hairden4" value="H">Few - 1 to 2 times</label><br>
+                <label><input type="radio" name="hairden4" value="M">Moderate - 3 to 4 times</label><br>
+                <label><input type="radio" name="hairden4" value="L">Many - 5 or more times</label><br>
+                </div>
+                <div class="radio-group" data-required="true">
+                <p class="hairtt">How quickly do you go through a bottle of conditioner or styling cream?</p>
+                <label><input type="radio" name="hairden5" value="H">My hair requires significant product volume just to coat every strand, meaning I empty bottles fast</label><br>
+                <label><input type="radio" name="hairden5" value="M">Moderate</label><br>
+                <label><input type="radio" name="hairden5" value="L">My hair requires only a coin-sized amount before becoming over-saturated</label><br>
+                </div>
+                <div class="radio-group" data-required="true">
+                <p class="hairtt">Do heavy styling creams make your hair look flat and stringy?</p>
+                <label><input type="radio" name="hairden6" value="L">Yes - my hair lacks the strand volume to support heavy products, causing strands to clump together and expose more scalp</label><br>
+                <label><input type="radio" name="hairden6" value="M">Sometimes - my hair can handle some heavy products, but too much will weigh it down</label><br>
+                <label><input type="radio" name="hairden6" value="H">No - my hair thrives on heavier creams and gels to weigh down excess bulk</label><br>
+                </div>
                 </fieldset>
                 <fieldset  class="hairfield">
                 <legend class="hairt">Hair Thickness</legend>
-                <label for="hairthick" class="hairtt">When you roll a single dry strand between your thumb and index finger, can you feel it?</label><br>
-                <input type="radio" id="hairthick" name="hairthick1" value="CT">Yes - It feels distinct, rough or wiry like sewing thread<br>
-                <input type="radio" id="hairthick" name="hairthick1" value="MT">Sometimes - It feels like a standard piece of cotton thread<br>
-                <input type="radio" id="hairthick" name="hairthick1" value="FT">No - I can barely feel the strand or cannot feel it at all<br>
-                <label for="hairthick" class="hairtt">How visible is a single hair strand when placed on a contrasting surface?</label><br>
-                <input type="radio" id="hairthick" name="hairthick2" value="CT">Highly visible - It stands out clearly against the surface<br>
-                <input type="radio" id="hairthick" name="hairthick2" value="MT">Moderately visible - It is noticeable but not overly prominent<br>
-                <input type="radio" id="hairthick" name="hairthick2" value="FT">Low visibility - It looks almost transparent or like a faint shadow<br>
-                <label for="hairthick" class="hairtt">How easily does a single strand snap when you gently tug both ends?</label><br>
-                <input type="radio" id="hairthick" name="hairthick3" value="FT">Easily - It breaks with minimal force<br>
-                <input type="radio" id="hairthick" name="hairthick3" value="MT">Moderately - It requires a fair amount of force to break<br>
-                <input type="radio" id="hairthick" name="hairthick3" value="CT">Hardly - It is very resilient and resists breaking<br>
-                <label for="hairthick" class="hairtt">Does your hair tangle into tiny, tight knots easily?</label><br>
-                <input type="radio" id="hairthick" name="hairthick4" value="FT">Yes - It tangles frequently and is difficult to detangle<br>
-                <input type="radio" id="hairthick" name="hairthick4" value="MT">Sometimes - It tangles occasionally, mainly when wet<br>
-                <input type="radio" id="hairthick" name="hairthick4" value="CT">No - It rarely tangles and is easy to manage<br>
-                <label for="hairthick" class="hairtt">How well does your hair hold a heat-styled curl or volume?</label><br>
-                <input type="radio" id="hairthick" name="hairthick5" value="CT">Very well - It maintains the style for a long time<br>
-                <input type="radio" id="hairthick" name="hairthick5" value="MT">Well - It holds the style for a reasonable amount of time<br>
-                <input type="radio" id="hairthick" name="hairthick5" value="FT">Poorly - It loses the style quickly<br>
-                <label for="hairthick" class="hairtt">How does your hair react to protein-rich masks or treatments?</label><br>
-                <input type="radio" id="hairthick" name="hairthick6" value="CT">My hair can become stiff, brittle, or straw-like if overloaded with extra protein<br>
-                <input type="radio" id="hairthick" name="hairthick6" value="MT">My hair shows some improvement<br>
-                <input type="radio" id="hairthick" name="hairthick6" value="FT">My hair frequently benefits from lightweight proteins to reinforce its delicate structure<br>
-                <button type="submit" class="hairsubmit">Submit</button>
+                <div class="radio-group" data-required="true">
+                <p class="hairtt">When you roll a single dry strand between your thumb and index finger, can you feel it?</p>
+                <label><input type="radio" name="hairthick1" value="CT">Yes - It feels distinct, rough or wiry like sewing thread</label><br>
+                <label><input type="radio" name="hairthick1" value="MT">Sometimes - It feels like a standard piece of cotton thread</label><br>
+                <label><input type="radio" name="hairthick1" value="FT">No - I can barely feel the strand or cannot feel it at all</label><br>
+                </div>
+                <div class="radio-group" data-required="true">
+                <p class="hairtt">How visible is a single hair strand when placed on a contrasting surface?</p>
+                <label><input type="radio" name="hairthick2" value="CT">Highly visible - It stands out clearly against the surface</label><br>
+                <label><input type="radio" name="hairthick2" value="MT">Moderately visible - It is noticeable but not overly prominent</label><br>
+                <label><input type="radio" name="hairthick2" value="FT">Low visibility - It looks almost transparent or like a faint shadow</label><br>
+                </div>
+                <div class="radio-group" data-required="true">
+                <p class="hairtt">How easily does a single strand snap when you gently tug both ends?</p>
+                <label><input type="radio" name="hairthick3" value="FT">Easily - It breaks with minimal force</label><br>
+                <label><input type="radio" name="hairthick3" value="MT">Moderately - It requires a fair amount of force to break</label><br>
+                <label><input type="radio" name="hairthick3" value="CT">Hardly - It is very resilient and resists breaking</label><br>
+                </div>
+                <div class="radio-group" data-required="true">
+                <p class="hairtt">Does your hair tangle into tiny, tight knots easily?</p>
+                <label><input type="radio" name="hairthick4" value="FT">Yes - It tangles frequently and is difficult to detangle</label><br>
+                <label><input type="radio" name="hairthick4" value="MT">Sometimes - It tangles occasionally, mainly when wet</label><br>
+                <label><input type="radio" name="hairthick4" value="CT">No - It rarely tangles and is easy to manage</label><br>
+                </div>
+                <div class="radio-group" data-required="true">
+                <p class="hairtt">How well does your hair hold a heat-styled curl or volume?</p>
+                <label><input type="radio" name="hairthick5" value="CT">Very well - It maintains the style for a long time</label><br>
+                <label><input type="radio" name="hairthick5" value="MT">Well - It holds the style for a reasonable amount of time</label><br>
+                <label><input type="radio" name="hairthick5" value="FT">Poorly - It loses the style quickly</label><br>
+                </div>
+                <div class="radio-group" data-required="true">
+                <p class="hairtt">How does your hair react to protein-rich masks or treatments?</p>
+                <label><input type="radio" name="hairthick6" value="CT">My hair can become stiff, brittle, or straw-like if overloaded with extra protein</label><br>
+                <label><input type="radio" name="hairthick6" value="MT">My hair shows some improvement</label><br>
+                <label><input type="radio" name="hairthick6" value="FT">My hair frequently benefits from lightweight proteins to reinforce its delicate structure</label><br>
+                </div>
             </fieldset>
+            <button type="submit" class="hairsubmit">Submit</button>
+            <div id="HresponseBox"></div>
         </form>
     </section>
+    <script src="index.js"></script>
     </body>
     <footer class="footer"><p>&#169 2026 BeautiYou | Designed by WINIMO</p></footer>
 </html>
