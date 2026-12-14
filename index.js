@@ -1,5 +1,5 @@
 const bodyForm = document.getElementById('bodyform');
-const responseBox = document.getElementById('responseBox');
+const responseBox = document.getElementById('BresponseBox');
 const btn = document.querySelector(".submit");
 
 function calculateBodyShape(shoulders, bust, waist, hips) {

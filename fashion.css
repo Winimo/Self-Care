@@ -742,23 +742,31 @@ body-content{
   box-shadow: 0 6px 14px rgba(0, 123, 255, 0.3);
   transform: translateY(-2px);
 }
-#responseBox {
+#BresponseBox {
     font-size: 30px;
     margin-top: 20px;
     color: #000;
+    background-color: rgb(51, 51, 212);
+    border-radius: 10px;
 }
 #FresponseBox {
     font-size: 30px;
     margin-top: 20px;
     color: #000;
+    background-color: rgb(51, 51, 212);
+    border-radius: 10px;
 }
 #HresponseBox {
     font-size: 30px;
     margin-top: 20px;
     color: #000;
+    background-color: rgb(51, 51, 212);
+    border-radius: 10px;
 }
 #SresponseBox {
     font-size: 30px;
     margin-top: 20px;
     color: #000;
+    background-color: rgb(51, 51, 212);
+    border-radius: 10px;
 }
