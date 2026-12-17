@@ -1,7 +1,7 @@
 Personal Style & Appearance Guide
 
 An interactive, mobile-friendly web application designed to help users understand their unique features—including body shape, face shape, hair type, and skin tone—using plain HTML, CSS, and vanilla JavaScript.
-🔗 Live Demo: [Insert Your GitHub Pages Link Here]
+🔗 Live Demo: https://winimo.github.io/Self-Care/
 
 Features
 
