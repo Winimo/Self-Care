@@ -340,13 +340,6 @@ body-content{
 .measure{
     margin-bottom: 0px;
 }
-.measures{
-    position: relative;
-    margin-bottom: 50px;
-    padding: 14px 45px 14px 45px;
-    border: 1px solid;
-    font-size: 20px;
-}
 .measurement-unit{
     margin: 8px 0 0 0;
     padding: 10px 18px;
