@@ -54,10 +54,6 @@ body {
     background-image: url(fImages/beautiyou.mp4);
     background-size: cover;
 }
-.index .nav-bar1 {
-    background-color: transparent;
-    background-image: none;
-}
 .nav-links a {
     text-decoration: none;
     color: #000000;
@@ -769,4 +765,404 @@ body-content{
     color: #000;
     background-color: rgb(51, 51, 212);
     border-radius: 10px;
+}
+
+/* Responsive layout */
+img,
+video,
+iframe {
+    max-width: 100%;
+}
+
+.navbar-toggle {
+    display: none;
+}
+
+.footer {
+    width: 100%;
+    padding: 20px 16px;
+    text-align: center;
+}
+
+.bodyimg,
+.faceimg,
+.hairimg,
+.skinimg {
+    display: block;
+}
+
+.index video {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+iframe {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+}
+
+.welcomebody {
+    left: 0;
+    width: 100%;
+    font-size: clamp(64px, 14vw, 200px);
+    z-index: 2;
+}
+
+.bodyt {
+    width: 100%;
+    overflow-x: auto;
+    padding: 0 16px;
+}
+
+.bodyt table {
+    width: min(100%, 900px);
+}
+
+@media (max-width: 1024px) {
+    .bodyimg,
+    .faceimg,
+    .hairimg,
+    .skinimg {
+        width: 100%;
+        height: auto;
+        max-height: 750px;
+        object-fit: cover;
+    }
+
+    body {
+        padding-top: 76px;
+    }
+
+    .favicon {
+        width: 64px;
+        height: 64px;
+    }
+
+    .nav-bar,
+    .nav-bar1 {
+        min-height: 76px;
+    }
+
+    .nav-links {
+        gap: 16px;
+        font-size: 18px;
+    }
+
+    .welcome {
+        font-size: clamp(56px, 10vw, 80px);
+    }
+
+    .bodyshape,
+    .faceshape,
+    .hair,
+    .skin {
+        flex-wrap: wrap;
+    }
+
+    .bodyshape > div,
+    .faceshape > div,
+    .hair > .type,
+    .skin > .type {
+        flex: 1 1 calc(50% - 16px);
+    }
+
+    .shapeimg,
+    .hbody img,
+    .xbody img,
+    .abody img,
+    .vbody img,
+    .obody img,
+    .diamondbody img,
+    .spoonbody img,
+    .tophourglass img,
+    .bottomhourglass img,
+    .type img {
+        width: min(300px, 100%);
+        height: auto;
+    }
+
+    .welcomebody {
+        font-size: clamp(60px, 12vw, 120px);
+    }
+}
+
+@media (max-width: 768px) {
+    body {
+        padding-top: 68px;
+    }
+
+    .nav-bar,
+    .nav-bar1 {
+        min-height: 68px;
+        padding: 6px 12px;
+    }
+
+    .favicon {
+        width: 56px;
+        height: 56px;
+    }
+
+    .navbar-toggle {
+        display: flex;
+        width: 44px;
+        height: 44px;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 6px;
+        cursor: pointer;
+    }
+
+    .navbar-toggle span {
+        display: block;
+        width: 26px;
+        height: 3px;
+        background: #000;
+        border-radius: 3px;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 68px;
+        left: 0;
+        right: 0;
+        width: 100%;
+        padding: 12px 16px 18px;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        background: rgba(255, 255, 255, 0.98);
+        box-shadow: 0 8px 16px rgba(0, 0, 0, 0.12);
+    }
+
+    .nav-links li {
+        width: 100%;
+    }
+
+    .nav-links a {
+        display: block;
+        width: 100%;
+        padding: 12px;
+        text-align: center;
+    }
+
+    .nav-toggle-input:checked ~ .nav-links {
+        display: flex;
+    }
+
+    .welcome {
+        padding: 60px 16px 20px;
+        font-size: clamp(42px, 14vw, 64px);
+    }
+
+    .welh2 {
+        padding: 0 16px;
+    }
+
+    .welh2 h2,
+    .bea h3,
+    .bea h4 {
+        font-size: clamp(24px, 7vw, 36px);
+    }
+
+    .welh2 p,
+    .bea {
+        font-size: 18px;
+    }
+
+    .bea {
+        padding: 0 16px;
+    }
+
+    .body-outline-wrap {
+        width: min(600px, 100%);
+    }
+
+    .welcomebody {
+        position: absolute;
+        top: 68px;
+        left: 0;
+        right: 0;
+        width: 100%;
+        margin: 0;
+        font-size: clamp(48px, 16vw, 86px);
+        color: #ffffff;
+        text-align: center;
+        z-index: 2;
+    }
+
+    .body-content,
+    .face-content,
+    .hair-content,
+    .skin-content {
+        padding: 0 16px;
+    }
+
+    .body-content h2,
+    .face-content h2,
+    .hair-content h2,
+    .skin-content h2 {
+        font-size: 30px;
+    }
+
+    .body-content h3,
+    .face-content h3,
+    .hair-content h3,
+    .skin-content h3,
+    .body-content p,
+    .face-content p,
+    .hair-content p,
+    .skin-content p,
+    .hair-content li,
+    .skin-content li,
+    .hbodyp,
+    .xbodyp,
+    .abodyp,
+    .vbodyp,
+    .obodyp,
+    .diamondbodyp,
+    .spoonbodyp,
+    .tophourglassbodyp,
+    .bottomhourglassbodyp,
+    .ovalp,
+    .roundp,
+    .squarep,
+    .heartp,
+    .diamondp,
+    .rectanglep,
+    .oblongp,
+    .trianglep,
+    .inverted-trianglep,
+    .forep,
+    .cheekp,
+    .jawp,
+    .facelp {
+        font-size: 18px;
+    }
+
+    .bodyshape,
+    .faceshape,
+    .hair,
+    .skin {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .bodyshape > div,
+    .faceshape > div,
+    .hair > .type,
+    .skin > .type {
+        flex: 1 1 100%;
+        width: 100%;
+        border-right: none;
+        border-bottom: 1px solid currentColor;
+        padding: 16px 8px;
+    }
+
+    .bodyshape > div:last-child,
+    .faceshape > div:last-child,
+    .hair > .type:last-child,
+    .skin > .type:last-child {
+        border-bottom: none;
+    }
+
+    .bodyt table {
+        width: 700px;
+    }
+
+    .bodyt th,
+    .bodyt td {
+        padding: 8px;
+        font-size: 16px;
+    }
+
+    #bodyform,
+    #faceform,
+    #hairform,
+    #skinform {
+        width: 100%;
+        margin: 20px 0 0;
+        padding: 0 12px;
+    }
+
+    .bodyfield,
+    .facefield,
+    .hairfield,
+    .skinfield {
+        width: 100%;
+        padding: 16px;
+    }
+
+    .measures {
+        width: 100%;
+        max-width: 320px;
+        margin-bottom: 24px;
+        padding: 12px;
+    }
+
+    .radio-group,
+    .hairfield,
+    .skinfield {
+        max-width: 100%;
+    }
+
+    #BresponseBox,
+    #FresponseBox,
+    #HresponseBox,
+    #SresponseBox {
+        font-size: 20px;
+        padding: 12px;
+    }
+}
+
+@media (max-width: 480px) {
+    .nav-links {
+        top: 68px;
+    }
+
+    .body-outline-wrap {
+        width: 100%;
+    }
+
+    .shapeimg,
+    .hbody img,
+    .xbody img,
+    .abody img,
+    .vbody img,
+    .obody img,
+    .diamondbody img,
+    .spoonbody img,
+    .tophourglass img,
+    .bottomhourglass img,
+    .type img,
+    .forehead img,
+    .cheekbone img,
+    .jawline img,
+    .facelength img {
+        width: 100%;
+        max-width: 280px;
+        height: auto;
+    }
+
+    .welcome {
+        font-size: 38px;
+    }
+
+    .measurement-unit,
+    .measures,
+    select,
+    input {
+        max-width: 100%;
+    }
+
+    .submit,
+    .Fsubmit,
+    .hairsubmit,
+    .skinsubmit {
+        min-height: 44px;
+    }
 }
